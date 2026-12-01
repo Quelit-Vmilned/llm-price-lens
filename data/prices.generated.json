@@ -1,7 +1,71 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-30T12:11:50.994Z",
+  "generatedAt": "2026-12-01T03:02:12.337Z",
   "models": [
+    {
+      "modelId": "alibaba/ZHIPU/GLM-5.2",
+      "provider": "Alibaba",
+      "displayName": "GLM-5.2",
+      "apiModelIds": [
+        "ZHIPU/GLM-5.2"
+      ],
+      "aliases": [
+        "阿里",
+        "通义千问",
+        "千问",
+        "Qwen"
+      ],
+      "tags": [
+        "glm",
+        "open-weights"
+      ],
+      "summary": "Open flagship GLM for long-horizon coding agents and million-token context work",
+      "inputPerMillionUsd": 1.4,
+      "outputPerMillionUsd": 4.4,
+      "cachedInputPerMillionUsd": 0.26,
+      "contextWindow": 1000000,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-06-13T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "alibaba/ZHIPU/GLM-5.3",
+      "provider": "Alibaba",
+      "displayName": "GLM-5.3",
+      "apiModelIds": [
+        "ZHIPU/GLM-5.3"
+      ],
+      "aliases": [
+        "阿里",
+        "通义千问",
+        "千问",
+        "Qwen"
+      ],
+      "tags": [
+        "glm",
+        "open-weights"
+      ],
+      "summary": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
+      "inputPerMillionUsd": 1.4,
+      "outputPerMillionUsd": 4.4,
+      "cachedInputPerMillionUsd": 0.26,
+      "contextWindow": 1000000,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-08-14T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
     {
       "modelId": "alibaba/deepseek-v4-flash-0731",
       "provider": "Alibaba",
@@ -195,6 +259,38 @@
       "benchmarkCapturedAt": null
     },
     {
+      "modelId": "alibaba/kimi/kimi-k3",
+      "provider": "Alibaba",
+      "displayName": "Kimi K3",
+      "apiModelIds": [
+        "kimi/kimi-k3"
+      ],
+      "aliases": [
+        "阿里",
+        "通义千问",
+        "千问",
+        "Qwen"
+      ],
+      "tags": [
+        "kimi",
+        "open-weights"
+      ],
+      "summary": "Multimodal Kimi model with 1M context and always-on thinking for long-horizon agent work",
+      "inputPerMillionUsd": 3,
+      "outputPerMillionUsd": 15,
+      "cachedInputPerMillionUsd": 0.3,
+      "contextWindow": 1048576,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-07-16T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
       "modelId": "alibaba/mindlab/macaron-v1-tall",
       "provider": "Alibaba",
       "displayName": "Macaron V1 Tall",
@@ -354,6 +450,37 @@
       "benchmarkCapturedAt": null
     },
     {
+      "modelId": "alibaba/qwen-flash-character",
+      "provider": "Alibaba",
+      "displayName": "Qwen Flash Character",
+      "apiModelIds": [
+        "qwen-flash-character"
+      ],
+      "aliases": [
+        "阿里",
+        "通义千问",
+        "千问",
+        "Qwen"
+      ],
+      "tags": [
+        "qwen-flash"
+      ],
+      "summary": "Fast, low-cost Qwen role-playing model for multilingual character chat",
+      "inputPerMillionUsd": 0.05,
+      "outputPerMillionUsd": 0.4,
+      "cachedInputPerMillionUsd": 0.01,
+      "contextWindow": 32768,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-01-13T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
       "modelId": "alibaba/qwen-max",
       "provider": "Alibaba",
       "displayName": "Qwen Max",
@@ -377,6 +504,64 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2025-01-25T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "alibaba/qwen-mt-flash",
+      "provider": "Alibaba",
+      "displayName": "Qwen-MT Flash",
+      "apiModelIds": [
+        "qwen-mt-flash"
+      ],
+      "aliases": [
+        "阿里",
+        "通义千问",
+        "千问",
+        "Qwen"
+      ],
+      "tags": [],
+      "summary": "Fast, low-cost translation model across 92 languages with terminology and format control",
+      "inputPerMillionUsd": 0.16,
+      "outputPerMillionUsd": 0.49,
+      "cachedInputPerMillionUsd": null,
+      "contextWindow": 16384,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2025-11-11T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "alibaba/qwen-mt-lite",
+      "provider": "Alibaba",
+      "displayName": "Qwen-MT Lite",
+      "apiModelIds": [
+        "qwen-mt-lite"
+      ],
+      "aliases": [
+        "阿里",
+        "通义千问",
+        "千问",
+        "Qwen"
+      ],
+      "tags": [],
+      "summary": "Lightweight translation model across 32 languages for real-time, low-cost use",
+      "inputPerMillionUsd": 0.12,
+      "outputPerMillionUsd": 0.36,
+      "cachedInputPerMillionUsd": null,
+      "contextWindow": 16384,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2025-11-19T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
@@ -439,6 +624,37 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2025-09-11T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "alibaba/qwen-plus-character",
+      "provider": "Alibaba",
+      "displayName": "Qwen Plus Character",
+      "apiModelIds": [
+        "qwen-plus-character"
+      ],
+      "aliases": [
+        "阿里",
+        "通义千问",
+        "千问",
+        "Qwen"
+      ],
+      "tags": [
+        "qwen-plus"
+      ],
+      "summary": "Qwen role-playing model for character chat with consistent personas and empathetic dialogue",
+      "inputPerMillionUsd": 0.5,
+      "outputPerMillionUsd": 1.4,
+      "cachedInputPerMillionUsd": 0.1,
+      "contextWindow": 131072,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-01-30T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
@@ -2808,63 +3024,6 @@
       "benchmarkCapturedAt": null
     },
     {
-      "modelId": "mistral/codestral-2508",
-      "provider": "Mistral",
-      "displayName": "Codestral 25.08",
-      "apiModelIds": [
-        "codestral-2508"
-      ],
-      "aliases": [
-        "密斯特拉尔"
-      ],
-      "tags": [
-        "codestral"
-      ],
-      "summary": "Mistral code model for low-latency completion, fill-in-the-middle, and code generation",
-      "inputPerMillionUsd": 0.3,
-      "outputPerMillionUsd": 0.9,
-      "cachedInputPerMillionUsd": 0.03,
-      "contextWindow": 256000,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2025-07-30T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "mistral/codestral-latest",
-      "provider": "Mistral",
-      "displayName": "Codestral (latest)",
-      "apiModelIds": [
-        "codestral-latest"
-      ],
-      "aliases": [
-        "密斯特拉尔"
-      ],
-      "tags": [
-        "codestral",
-        "open-weights"
-      ],
-      "summary": "Mistral code model for completions, refactors, and developer IDE workflows",
-      "inputPerMillionUsd": 0.3,
-      "outputPerMillionUsd": 0.9,
-      "cachedInputPerMillionUsd": 0.03,
-      "contextWindow": 256000,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2025-01-04T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
       "modelId": "mistral/deepseek-v4-1-flash-1017",
       "provider": "Mistral",
       "displayName": "DeepSeek V4.1 Flash 1017",
@@ -4114,34 +4273,6 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2026-10-19T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "togetherai/Prism-ML/Ternary-Bonsai-27B",
-      "provider": "Together AI",
-      "displayName": "Ternary Bonsai 27B",
-      "apiModelIds": [
-        "Prism-ML/Ternary-Bonsai-27B"
-      ],
-      "aliases": [
-        "Together AI"
-      ],
-      "tags": [
-        "open-weights"
-      ],
-      "summary": "Ternary-weight build of Qwen3.6 27B for reasoning, image understanding and tool use on local hardware",
-      "inputPerMillionUsd": 0,
-      "outputPerMillionUsd": 0,
-      "cachedInputPerMillionUsd": null,
-      "contextWindow": 262144,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2026-07-04T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
