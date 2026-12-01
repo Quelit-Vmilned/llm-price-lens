@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T03:02:12.337Z",
+  "generatedAt": "2026-12-01T20:50:25.870Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -2506,9 +2506,9 @@
         "gemini"
       ],
       "summary": "Google's flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents",
-      "inputPerMillionUsd": 2,
-      "outputPerMillionUsd": 10,
-      "cachedInputPerMillionUsd": 0.1,
+      "inputPerMillionUsd": 4,
+      "outputPerMillionUsd": 20,
+      "cachedInputPerMillionUsd": 0.2,
       "contextWindow": 1048576,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
@@ -2536,9 +2536,9 @@
         "gemini"
       ],
       "summary": "Google's most capable reasoning model for complex software engineering, deep math and science, high factual accuracy, and long-horizon autonomous agents",
-      "inputPerMillionUsd": 2,
-      "outputPerMillionUsd": 10,
-      "cachedInputPerMillionUsd": 0.1,
+      "inputPerMillionUsd": 4,
+      "outputPerMillionUsd": 20,
+      "cachedInputPerMillionUsd": 0.2,
       "contextWindow": 1048576,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
@@ -2864,9 +2864,9 @@
         "open-weights"
       ],
       "summary": "Open GPT reasoning model for self-hosted agents and controllable deployments",
-      "inputPerMillionUsd": 0.15,
-      "outputPerMillionUsd": 0.6,
-      "cachedInputPerMillionUsd": 0.075,
+      "inputPerMillionUsd": 0.33,
+      "outputPerMillionUsd": 0.71,
+      "cachedInputPerMillionUsd": 0.17,
       "contextWindow": 131072,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
@@ -2893,9 +2893,9 @@
         "open-weights"
       ],
       "summary": "Open-weight GPT model for self-hosted reasoning and instruction-following workloads",
-      "inputPerMillionUsd": 0.075,
-      "outputPerMillionUsd": 0.3,
-      "cachedInputPerMillionUsd": 0.0375,
+      "inputPerMillionUsd": 0.17,
+      "outputPerMillionUsd": 0.36,
+      "cachedInputPerMillionUsd": 0.09,
       "contextWindow": 131072,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
@@ -2922,9 +2922,9 @@
         "open-weights"
       ],
       "summary": "Safety model for policy screening, moderation, and risk-aware routing workflows",
-      "inputPerMillionUsd": 0.075,
-      "outputPerMillionUsd": 0.3,
-      "cachedInputPerMillionUsd": 0.0375,
+      "inputPerMillionUsd": 0.17,
+      "outputPerMillionUsd": 0.36,
+      "cachedInputPerMillionUsd": 0.09,
       "contextWindow": 131072,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
@@ -3773,9 +3773,9 @@
         "gpt-sol"
       ],
       "summary": "Frontier GPT-5.6 model for complex professional work, coding, and agentic workflows",
-      "inputPerMillionUsd": 4,
-      "outputPerMillionUsd": 20,
-      "cachedInputPerMillionUsd": 0.4,
+      "inputPerMillionUsd": 5,
+      "outputPerMillionUsd": 30,
+      "cachedInputPerMillionUsd": 0.5,
       "contextWindow": 1050000,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
@@ -3831,9 +3831,9 @@
         "gpt-sol"
       ],
       "summary": "Frontier GPT-5.6 model for complex professional work, coding, and agentic workflows",
-      "inputPerMillionUsd": 4,
-      "outputPerMillionUsd": 20,
-      "cachedInputPerMillionUsd": 0.4,
+      "inputPerMillionUsd": 5,
+      "outputPerMillionUsd": 30,
+      "cachedInputPerMillionUsd": 0.5,
       "contextWindow": 1050000,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
@@ -4186,64 +4186,6 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2026-11-24T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "openai/gpt-daybreak-blue-latest",
-      "provider": "OpenAI",
-      "displayName": "Daybreak Blue",
-      "apiModelIds": [
-        "gpt-daybreak-blue-latest"
-      ],
-      "aliases": [
-        "GPT",
-        "ChatGPT"
-      ],
-      "tags": [
-        "gpt-sol"
-      ],
-      "summary": "Alias for flagship general-purpose models with safeguards for defensive cybersecurity work",
-      "inputPerMillionUsd": 4,
-      "outputPerMillionUsd": 20,
-      "cachedInputPerMillionUsd": 0.4,
-      "contextWindow": 1050000,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2026-08-07T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "openai/gpt-daybreak-red-latest",
-      "provider": "OpenAI",
-      "displayName": "Daybreak Red",
-      "apiModelIds": [
-        "gpt-daybreak-red-latest"
-      ],
-      "aliases": [
-        "GPT",
-        "ChatGPT"
-      ],
-      "tags": [
-        "gpt"
-      ],
-      "summary": "Alias for advanced cybersecurity models for authorized vulnerability research and security testing",
-      "inputPerMillionUsd": 12.5,
-      "outputPerMillionUsd": 75,
-      "cachedInputPerMillionUsd": 1.25,
-      "contextWindow": 400000,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2026-08-07T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,

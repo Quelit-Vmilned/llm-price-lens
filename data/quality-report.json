@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T03:02:12.337Z",
-  "inputHash": "fb449235b6e97ab6c634bafa07abd460ad6714873ce118abf5c1cd8836b526c7",
+  "generatedAt": "2026-12-01T20:50:25.870Z",
+  "inputHash": "2932100cf384181e52efc6dfc9fc5ed96fe716970620e15d2f2698c489382513",
   "sourceCount": 1,
   "providerCount": 13,
-  "recordCount": 192,
+  "recordCount": 190,
   "sources": [
     {
       "name": "models.dev",
@@ -13,8 +13,8 @@
       "auditedCommit": "c08035fc978ae61a2aa395230e855cdc80d9c204",
       "license": "MIT",
       "licenseSha256": "dc2dc41c9fea2fd3c41c21c6f484844cab367800b88ff24781f980ad3a9d160a",
-      "payloadSha256": "bba6fa712c7f10d2603bdb2cfd6f0e3f8e8a91497ae3f6e9a94722b263d339da",
-      "etag": "W/\"bba6fa712c7f10d2603bdb2cfd6f0e3f\"",
+      "payloadSha256": "772fe26ea4013217abdef44bff09958c4358db1a48067d85066ff9825acf70f3",
+      "etag": "W/\"772fe26ea4013217abdef44bff09958c\"",
       "lastModified": null
     }
   ],
@@ -24,8 +24,8 @@
     "cachedInputPerMillionUsd": 44,
     "contextWindow": 0,
     "sourceUpdatedAt": 2,
-    "verifiedAt": 192,
-    "benchmarkScore": 192
+    "verifiedAt": 190,
+    "benchmarkScore": 190
   },
   "excluded": [
     {
@@ -43,6 +43,14 @@
     {
       "modelId": "alibaba/qwen3.5-397b-a17b",
       "reason": "Deprecated endpoint; historical price excluded"
+    },
+    {
+      "modelId": "alibaba/qwen3.5-omni-flash",
+      "reason": "Image generation, audio or realtime billing is outside base text-token comparison"
+    },
+    {
+      "modelId": "alibaba/qwen3.5-omni-plus",
+      "reason": "Image generation, audio or realtime billing is outside base text-token comparison"
     },
     {
       "modelId": "alibaba/qwen3.5-plus",
@@ -294,6 +302,14 @@
     },
     {
       "modelId": "openai/gpt-5.4-nano",
+      "reason": "Deprecated endpoint; historical price excluded"
+    },
+    {
+      "modelId": "openai/gpt-daybreak-blue-latest",
+      "reason": "Deprecated endpoint; historical price excluded"
+    },
+    {
+      "modelId": "openai/gpt-daybreak-red-latest",
       "reason": "Deprecated endpoint; historical price excluded"
     },
     {
