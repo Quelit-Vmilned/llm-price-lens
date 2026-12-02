@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-01T20:50:25.870Z",
-  "inputHash": "2932100cf384181e52efc6dfc9fc5ed96fe716970620e15d2f2698c489382513",
+  "generatedAt": "2026-12-02T16:43:10.212Z",
+  "inputHash": "e04af6f775a88382926c92217090f085a4c802c624dc97bf82d76a79e5e766a2",
   "sourceCount": 1,
   "providerCount": 13,
-  "recordCount": 190,
+  "recordCount": 191,
   "sources": [
     {
       "name": "models.dev",
@@ -13,8 +13,8 @@
       "auditedCommit": "c08035fc978ae61a2aa395230e855cdc80d9c204",
       "license": "MIT",
       "licenseSha256": "dc2dc41c9fea2fd3c41c21c6f484844cab367800b88ff24781f980ad3a9d160a",
-      "payloadSha256": "772fe26ea4013217abdef44bff09958c4358db1a48067d85066ff9825acf70f3",
-      "etag": "W/\"772fe26ea4013217abdef44bff09958c\"",
+      "payloadSha256": "06f9bc4f13665df9f73c6645970def1d6c36b415381e6a746c23b946b45535b9",
+      "etag": "W/\"06f9bc4f13665df9f73c6645970def1d\"",
       "lastModified": null
     }
   ],
@@ -24,8 +24,8 @@
     "cachedInputPerMillionUsd": 44,
     "contextWindow": 0,
     "sourceUpdatedAt": 2,
-    "verifiedAt": 190,
-    "benchmarkScore": 190
+    "verifiedAt": 191,
+    "benchmarkScore": 191
   },
   "excluded": [
     {
@@ -249,10 +249,6 @@
       "reason": "Deprecated endpoint; historical price excluded"
     },
     {
-      "modelId": "openai/chatgpt-image-latest",
-      "reason": "Deprecated endpoint; historical price excluded"
-    },
-    {
       "modelId": "openai/gpt-4.1",
       "reason": "Deprecated endpoint; historical price excluded"
     },
@@ -310,14 +306,6 @@
     },
     {
       "modelId": "openai/gpt-daybreak-red-latest",
-      "reason": "Deprecated endpoint; historical price excluded"
-    },
-    {
-      "modelId": "openai/gpt-image-1-mini",
-      "reason": "Deprecated endpoint; historical price excluded"
-    },
-    {
-      "modelId": "openai/gpt-image-1.5",
       "reason": "Deprecated endpoint; historical price excluded"
     },
     {
