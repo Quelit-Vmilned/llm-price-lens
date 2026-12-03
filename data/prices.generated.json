@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:43:10.212Z",
+  "generatedAt": "2026-12-03T18:44:21.057Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -3451,6 +3451,34 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2026-08-26T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "mistral/zai-glm-5-4",
+      "provider": "Mistral",
+      "displayName": "GLM-5.4",
+      "apiModelIds": [
+        "zai-glm-5-4"
+      ],
+      "aliases": [
+        "密斯特拉尔"
+      ],
+      "tags": [
+        "glm"
+      ],
+      "summary": "Multimodal GLM flagship model for coding, agents, and complex project delivery",
+      "inputPerMillionUsd": 1.4,
+      "outputPerMillionUsd": 4.4,
+      "cachedInputPerMillionUsd": 0.14,
+      "contextWindow": 1048576,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-11-23T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,

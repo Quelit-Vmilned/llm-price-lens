@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-02T16:43:10.212Z",
-  "inputHash": "e04af6f775a88382926c92217090f085a4c802c624dc97bf82d76a79e5e766a2",
+  "generatedAt": "2026-12-03T18:44:21.057Z",
+  "inputHash": "ebc5c4a00ff2ae48ce75b9c4e0de4880b07fdfed11b0e6c490dd2c511a5e5e28",
   "sourceCount": 1,
   "providerCount": 13,
-  "recordCount": 191,
+  "recordCount": 192,
   "sources": [
     {
       "name": "models.dev",
@@ -13,8 +13,8 @@
       "auditedCommit": "c08035fc978ae61a2aa395230e855cdc80d9c204",
       "license": "MIT",
       "licenseSha256": "dc2dc41c9fea2fd3c41c21c6f484844cab367800b88ff24781f980ad3a9d160a",
-      "payloadSha256": "06f9bc4f13665df9f73c6645970def1d6c36b415381e6a746c23b946b45535b9",
-      "etag": "W/\"06f9bc4f13665df9f73c6645970def1d\"",
+      "payloadSha256": "76b0644279393a59cdc508e4dc901b2c5f09f06167cd49b609fd682aa4baf079",
+      "etag": "W/\"76b0644279393a59cdc508e4dc901b2c\"",
       "lastModified": null
     }
   ],
@@ -24,8 +24,8 @@
     "cachedInputPerMillionUsd": 44,
     "contextWindow": 0,
     "sourceUpdatedAt": 2,
-    "verifiedAt": 191,
-    "benchmarkScore": 191
+    "verifiedAt": 192,
+    "benchmarkScore": 192
   },
   "excluded": [
     {
