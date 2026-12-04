@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-03T18:44:21.057Z",
+  "generatedAt": "2026-12-04T09:54:36.029Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -419,37 +419,6 @@
       "benchmarkCapturedAt": null
     },
     {
-      "modelId": "alibaba/qwen-flash",
-      "provider": "Alibaba",
-      "displayName": "Qwen Flash",
-      "apiModelIds": [
-        "qwen-flash"
-      ],
-      "aliases": [
-        "阿里",
-        "通义千问",
-        "千问",
-        "Qwen"
-      ],
-      "tags": [
-        "qwen-flash"
-      ],
-      "summary": "Efficient Qwen model for fast chat, extraction, and high-volume workloads",
-      "inputPerMillionUsd": 0.05,
-      "outputPerMillionUsd": 0.4,
-      "cachedInputPerMillionUsd": 0.01,
-      "contextWindow": 1000000,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2025-07-28T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
       "modelId": "alibaba/qwen-flash-character",
       "provider": "Alibaba",
       "displayName": "Qwen Flash Character",
@@ -473,37 +442,6 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2026-01-13T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "alibaba/qwen-max",
-      "provider": "Alibaba",
-      "displayName": "Qwen Max",
-      "apiModelIds": [
-        "qwen-max"
-      ],
-      "aliases": [
-        "阿里",
-        "通义千问",
-        "千问",
-        "Qwen"
-      ],
-      "tags": [
-        "qwen-max"
-      ],
-      "summary": "Flagship Qwen model for complex reasoning, coding, and agentic workflows",
-      "inputPerMillionUsd": 1.6,
-      "outputPerMillionUsd": 6.4,
-      "cachedInputPerMillionUsd": 0.32,
-      "contextWindow": 32768,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2025-01-25T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
@@ -601,37 +539,6 @@
       "benchmarkCapturedAt": null
     },
     {
-      "modelId": "alibaba/qwen-plus",
-      "provider": "Alibaba",
-      "displayName": "Qwen Plus",
-      "apiModelIds": [
-        "qwen-plus"
-      ],
-      "aliases": [
-        "阿里",
-        "通义千问",
-        "千问",
-        "Qwen"
-      ],
-      "tags": [
-        "qwen-plus"
-      ],
-      "summary": "Qwen instruction model for multilingual chat, reasoning, and tool use",
-      "inputPerMillionUsd": 0.4,
-      "outputPerMillionUsd": 1.2,
-      "cachedInputPerMillionUsd": 0.08,
-      "contextWindow": 1000000,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2025-09-11T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
       "modelId": "alibaba/qwen-plus-character",
       "provider": "Alibaba",
       "displayName": "Qwen Plus Character",
@@ -717,195 +624,6 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2025-04-13T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "alibaba/qwen3-coder-flash",
-      "provider": "Alibaba",
-      "displayName": "Qwen3 Coder Flash",
-      "apiModelIds": [
-        "qwen3-coder-flash"
-      ],
-      "aliases": [
-        "阿里",
-        "通义千问",
-        "千问",
-        "Qwen"
-      ],
-      "tags": [
-        "qwen-coder-flash"
-      ],
-      "summary": "Qwen coding model for software agents, repository edits, and code reasoning",
-      "inputPerMillionUsd": 0.3,
-      "outputPerMillionUsd": 1.5,
-      "cachedInputPerMillionUsd": 0.06,
-      "contextWindow": 1000000,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2025-07-28T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "alibaba/qwen3-vl-plus",
-      "provider": "Alibaba",
-      "displayName": "Qwen3-VL Plus",
-      "apiModelIds": [
-        "qwen3-vl-plus"
-      ],
-      "aliases": [
-        "阿里",
-        "通义千问",
-        "千问",
-        "Qwen"
-      ],
-      "tags": [
-        "qwen-vl-plus"
-      ],
-      "summary": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-      "inputPerMillionUsd": 0.2,
-      "outputPerMillionUsd": 1.6,
-      "cachedInputPerMillionUsd": 0.04,
-      "contextWindow": 262144,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2025-09-23T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "alibaba/qwen3.5-122b-a10b",
-      "provider": "Alibaba",
-      "displayName": "Qwen3.5 122B-A10B",
-      "apiModelIds": [
-        "qwen3.5-122b-a10b"
-      ],
-      "aliases": [
-        "阿里",
-        "通义千问",
-        "千问",
-        "Qwen"
-      ],
-      "tags": [
-        "qwen",
-        "open-weights"
-      ],
-      "summary": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-      "inputPerMillionUsd": 0.4,
-      "outputPerMillionUsd": 3.2,
-      "cachedInputPerMillionUsd": null,
-      "contextWindow": 262144,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2026-02-23T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "alibaba/qwen3.5-27b",
-      "provider": "Alibaba",
-      "displayName": "Qwen3.5 27B",
-      "apiModelIds": [
-        "qwen3.5-27b"
-      ],
-      "aliases": [
-        "阿里",
-        "通义千问",
-        "千问",
-        "Qwen"
-      ],
-      "tags": [
-        "qwen",
-        "open-weights"
-      ],
-      "summary": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-      "inputPerMillionUsd": 0.3,
-      "outputPerMillionUsd": 2.4,
-      "cachedInputPerMillionUsd": null,
-      "contextWindow": 262144,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2026-02-23T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "alibaba/qwen3.5-35b-a3b",
-      "provider": "Alibaba",
-      "displayName": "Qwen3.5 35B-A3B",
-      "apiModelIds": [
-        "qwen3.5-35b-a3b"
-      ],
-      "aliases": [
-        "阿里",
-        "通义千问",
-        "千问",
-        "Qwen"
-      ],
-      "tags": [
-        "qwen",
-        "open-weights"
-      ],
-      "summary": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-      "inputPerMillionUsd": 0.25,
-      "outputPerMillionUsd": 2,
-      "cachedInputPerMillionUsd": null,
-      "contextWindow": 262144,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2026-02-23T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
-      "modelId": "alibaba/qwen3.5-flash",
-      "provider": "Alibaba",
-      "displayName": "Qwen3.5 Flash",
-      "apiModelIds": [
-        "qwen3.5-flash"
-      ],
-      "aliases": [
-        "阿里",
-        "通义千问",
-        "千问",
-        "Qwen"
-      ],
-      "tags": [
-        "qwen-flash"
-      ],
-      "summary": "Qwen vision-language model for visual reasoning, documents, and agent tasks",
-      "inputPerMillionUsd": 0.1,
-      "outputPerMillionUsd": 0.4,
-      "cachedInputPerMillionUsd": 0.01,
-      "contextWindow": 1000000,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2026-02-23T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
@@ -2491,36 +2209,6 @@
       "benchmarkCapturedAt": null
     },
     {
-      "modelId": "google/gemini-4-argon",
-      "provider": "Google",
-      "displayName": "Gemini 4 Argon",
-      "apiModelIds": [
-        "gemini-4-argon"
-      ],
-      "aliases": [
-        "Gemini",
-        "谷歌",
-        "双子座"
-      ],
-      "tags": [
-        "gemini"
-      ],
-      "summary": "Google's flagship reasoning model for complex software engineering, deep math and science, and long-horizon autonomous agents",
-      "inputPerMillionUsd": 4,
-      "outputPerMillionUsd": 20,
-      "cachedInputPerMillionUsd": 0.2,
-      "contextWindow": 1048576,
-      "sourceName": "models.dev",
-      "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2026-10-13T00:00:00Z",
-      "verifiedAt": null,
-      "status": "imported",
-      "benchmarkScore": null,
-      "benchmarkRank": null,
-      "benchmarkSource": null,
-      "benchmarkCapturedAt": null
-    },
-    {
       "modelId": "google/gemini-4-carbon",
       "provider": "Google",
       "displayName": "Gemini 4 Carbon",
@@ -3016,6 +2704,34 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2026-10-19T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "minimax/MiniMax-M4",
+      "provider": "MiniMax (minimax.io)",
+      "displayName": "MiniMax-M4",
+      "apiModelIds": [
+        "MiniMax-M4"
+      ],
+      "aliases": [
+        "海螺"
+      ],
+      "tags": [
+        "minimax-m"
+      ],
+      "summary": "MiniMax flagship natively multimodal model for long-horizon coding and agentic tasks",
+      "inputPerMillionUsd": 0.8,
+      "outputPerMillionUsd": 3.1,
+      "cachedInputPerMillionUsd": 0.05,
+      "contextWindow": 1000000,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-12-03T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
@@ -4729,6 +4445,34 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2026-11-04T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "togetherai/stepfun-ai/Step-5",
+      "provider": "Together AI",
+      "displayName": "Step 5",
+      "apiModelIds": [
+        "stepfun-ai/Step-5"
+      ],
+      "aliases": [
+        "Together AI"
+      ],
+      "tags": [
+        "step"
+      ],
+      "summary": "StepFun's flagship model for agentic work, coding and professional tasks, with native text, image and video input and a 1M-token context window",
+      "inputPerMillionUsd": 1,
+      "outputPerMillionUsd": 2.7,
+      "cachedInputPerMillionUsd": 0.1,
+      "contextWindow": 1048576,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-12-01T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
