@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-04T18:55:59.974Z",
-  "inputHash": "19de6c88106d2c6d97e5fd823d4a7a2fcaa3a9678c9a891c82f26518b34e80d0",
+  "generatedAt": "2026-12-05T01:43:23.805Z",
+  "inputHash": "bf88f20c0853ca3ff9967942aca9e8b5c5662ef4b9963f7c38b5fa2f506ffea1",
   "sourceCount": 1,
   "providerCount": 13,
-  "recordCount": 185,
+  "recordCount": 184,
   "sources": [
     {
       "name": "models.dev",
@@ -13,8 +13,8 @@
       "auditedCommit": "c08035fc978ae61a2aa395230e855cdc80d9c204",
       "license": "MIT",
       "licenseSha256": "dc2dc41c9fea2fd3c41c21c6f484844cab367800b88ff24781f980ad3a9d160a",
-      "payloadSha256": "67bc1523642ad25b1e1317074b77e155ee8cabc06731e0847f33f09b236c9a45",
-      "etag": "W/\"67bc1523642ad25b1e1317074b77e155\"",
+      "payloadSha256": "1710027edc5ef4bfecafb3be8c82d4983db07bd9116b282c405dc5c0f48b3e0d",
+      "etag": "W/\"1710027edc5ef4bfecafb3be8c82d498\"",
       "lastModified": null
     }
   ],
@@ -24,8 +24,8 @@
     "cachedInputPerMillionUsd": 41,
     "contextWindow": 0,
     "sourceUpdatedAt": 2,
-    "verifiedAt": 185,
-    "benchmarkScore": 185
+    "verifiedAt": 184,
+    "benchmarkScore": 184
   },
   "excluded": [
     {
@@ -378,6 +378,10 @@
     },
     {
       "modelId": "togetherai/openai/gpt-oss-120b",
+      "reason": "Deprecated endpoint; historical price excluded"
+    },
+    {
+      "modelId": "togetherai/reflection/Beam-1.0-501B-A23B",
       "reason": "Deprecated endpoint; historical price excluded"
     },
     {
