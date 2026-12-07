@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T07:54:32.407Z",
+  "generatedAt": "2026-12-07T21:43:27.170Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -1023,9 +1023,9 @@
         "qwen-max"
       ],
       "summary": "Flagship multimodal model for coding, office productivity, frontend design, and complex agentic tasks",
-      "inputPerMillionUsd": 1.5,
-      "outputPerMillionUsd": 4.5,
-      "cachedInputPerMillionUsd": 0.075,
+      "inputPerMillionUsd": 1.413,
+      "outputPerMillionUsd": 4.24,
+      "cachedInputPerMillionUsd": 0.071,
       "contextWindow": 1000000,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
