@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-08T19:43:57.832Z",
+  "generatedAt": "2026-12-09T04:41:25.395Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -4661,7 +4661,7 @@
     },
     {
       "modelId": "xai/grok-4.20-0309-non-reasoning",
-      "provider": "xAI",
+      "provider": "SpaceXSI",
       "displayName": "Grok 4.20 (Non-Reasoning)",
       "apiModelIds": [
         "grok-4.20-0309-non-reasoning"
@@ -4689,7 +4689,7 @@
     },
     {
       "modelId": "xai/grok-4.20-0309-reasoning",
-      "provider": "xAI",
+      "provider": "SpaceXSI",
       "displayName": "Grok 4.20 (Reasoning)",
       "apiModelIds": [
         "grok-4.20-0309-reasoning"
@@ -4717,7 +4717,7 @@
     },
     {
       "modelId": "xai/grok-4.20-multi-agent-0309",
-      "provider": "xAI",
+      "provider": "SpaceXSI",
       "displayName": "Grok 4.20 Multi-Agent",
       "apiModelIds": [
         "grok-4.20-multi-agent-0309"
@@ -4745,7 +4745,7 @@
     },
     {
       "modelId": "xai/grok-4.3",
-      "provider": "xAI",
+      "provider": "SpaceXSI",
       "displayName": "Grok 4.3",
       "apiModelIds": [
         "grok-4.3"
@@ -4773,7 +4773,7 @@
     },
     {
       "modelId": "xai/grok-4.5",
-      "provider": "xAI",
+      "provider": "SpaceXSI",
       "displayName": "Grok 4.5",
       "apiModelIds": [
         "grok-4.5"
@@ -4801,7 +4801,7 @@
     },
     {
       "modelId": "xai/grok-4.6",
-      "provider": "xAI",
+      "provider": "SpaceXSI",
       "displayName": "Grok 4.6",
       "apiModelIds": [
         "grok-4.6"
@@ -4829,7 +4829,7 @@
     },
     {
       "modelId": "xai/grok-4.7",
-      "provider": "xAI",
+      "provider": "SpaceXSI",
       "displayName": "Grok 4.7",
       "apiModelIds": [
         "grok-4.7"
