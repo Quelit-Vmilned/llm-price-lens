@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-09T18:49:09.077Z",
+  "generatedAt": "2026-12-10T08:11:43.991Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -4616,9 +4616,9 @@
         "open-weights"
       ],
       "summary": "Flagship GLM model for long-horizon coding, agents, and complex project delivery",
-      "inputPerMillionUsd": 1.4,
-      "outputPerMillionUsd": 4.4,
-      "cachedInputPerMillionUsd": 0.26,
+      "inputPerMillionUsd": 1.26,
+      "outputPerMillionUsd": 3.96,
+      "cachedInputPerMillionUsd": 0.234,
       "contextWindow": 1048575,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
