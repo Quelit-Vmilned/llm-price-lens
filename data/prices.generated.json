@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-11T17:58:16.672Z",
+  "generatedAt": "2026-12-12T09:23:25.898Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -3993,6 +3993,35 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2026-11-24T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "openai/gpt-6.3-astra",
+      "provider": "OpenAI",
+      "displayName": "GPT-6.3 Astra",
+      "apiModelIds": [
+        "gpt-6.3-astra"
+      ],
+      "aliases": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "tags": [
+        "gpt-astra"
+      ],
+      "summary": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "inputPerMillionUsd": 8,
+      "outputPerMillionUsd": 40,
+      "cachedInputPerMillionUsd": 0.4,
+      "contextWindow": 1050000,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-12-11T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
