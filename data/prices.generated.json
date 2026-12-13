@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-12T09:23:25.898Z",
+  "generatedAt": "2026-12-13T01:28:59.519Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -3769,6 +3769,35 @@
       "benchmarkCapturedAt": null
     },
     {
+      "modelId": "openai/gpt-6-luna-healthcare",
+      "provider": "OpenAI",
+      "displayName": "GPT-6 Luna Healthcare",
+      "apiModelIds": [
+        "gpt-6-luna-healthcare"
+      ],
+      "aliases": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "tags": [
+        "gpt-luna"
+      ],
+      "summary": "GPT-6 Luna paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "inputPerMillionUsd": 0.1,
+      "outputPerMillionUsd": 0.5,
+      "cachedInputPerMillionUsd": 0.01,
+      "contextWindow": 1050000,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-12-11T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
       "modelId": "openai/gpt-6-sol",
       "provider": "OpenAI",
       "displayName": "GPT-6 Sol",
@@ -3877,6 +3906,35 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2026-10-26T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "openai/gpt-6.1-terra-healthcare",
+      "provider": "OpenAI",
+      "displayName": "GPT-6.1 Terra Healthcare",
+      "apiModelIds": [
+        "gpt-6.1-terra-healthcare"
+      ],
+      "aliases": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "tags": [
+        "gpt-terra"
+      ],
+      "summary": "GPT-6.1 Terra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
+      "inputPerMillionUsd": 1,
+      "outputPerMillionUsd": 5,
+      "cachedInputPerMillionUsd": 0.05,
+      "contextWindow": 1050000,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-12-11T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
@@ -4015,6 +4073,35 @@
         "gpt-astra"
       ],
       "summary": "OpenAI's flagship reasoning model for complex coding, visual design, research and professional work, with native audio understanding.",
+      "inputPerMillionUsd": 8,
+      "outputPerMillionUsd": 40,
+      "cachedInputPerMillionUsd": 0.4,
+      "contextWindow": 1050000,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-12-11T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "openai/gpt-6.3-astra-healthcare",
+      "provider": "OpenAI",
+      "displayName": "GPT-6.3 Astra Healthcare",
+      "apiModelIds": [
+        "gpt-6.3-astra-healthcare"
+      ],
+      "aliases": [
+        "GPT",
+        "ChatGPT"
+      ],
+      "tags": [
+        "gpt-astra"
+      ],
+      "summary": "GPT-6.3 Astra paired with a harness tailored to clinical questions; its web search uses a dedicated index of medical sources.",
       "inputPerMillionUsd": 8,
       "outputPerMillionUsd": 40,
       "cachedInputPerMillionUsd": 0.4,
