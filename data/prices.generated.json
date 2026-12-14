@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-13T14:57:49.532Z",
+  "generatedAt": "2026-12-14T05:34:47.817Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -616,7 +616,7 @@
       "tags": [
         "qwen-plus"
       ],
-      "summary": "Qwen instruction model for multilingual chat, reasoning, and tool use",
+      "summary": "Qwen role-playing model for Japanese character chat with persona instruction following, topic advancement, and empathetic listening",
       "inputPerMillionUsd": 0.5,
       "outputPerMillionUsd": 1.4,
       "cachedInputPerMillionUsd": 0.1,
