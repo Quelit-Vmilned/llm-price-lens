@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T05:34:47.817Z",
+  "generatedAt": "2026-12-14T23:18:37.778Z",
   "models": [
     {
       "modelId": "alibaba/ZHIPU/GLM-5.2",
@@ -1997,7 +1997,7 @@
     {
       "modelId": "deepseek/deepseek-flash",
       "provider": "DeepSeek",
-      "displayName": "DeepSeek V4.1 Flash 1017",
+      "displayName": "DeepSeek V4.1 Flash 1214",
       "apiModelIds": [
         "deepseek-flash"
       ],
@@ -2017,14 +2017,14 @@
         "便宜",
         "低价"
       ],
-      "summary": "October 17 update of DeepSeek V4.1 Flash with improved reasoning, coding, agentic tasks, and visual understanding",
+      "summary": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
       "inputPerMillionUsd": 0.15,
       "outputPerMillionUsd": 0.6,
       "cachedInputPerMillionUsd": 0.003,
       "contextWindow": 1048576,
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
-      "sourceUpdatedAt": "2026-10-17T00:00:00Z",
+      "sourceUpdatedAt": "2026-12-14T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
@@ -2717,6 +2717,35 @@
       "benchmarkCapturedAt": null
     },
     {
+      "modelId": "minimax/DeepSeek-Flash",
+      "provider": "MiniMax (minimax.io)",
+      "displayName": "DeepSeek V4.1 Flash 1214",
+      "apiModelIds": [
+        "DeepSeek-Flash"
+      ],
+      "aliases": [
+        "海螺"
+      ],
+      "tags": [
+        "deepseek-flash",
+        "open-weights"
+      ],
+      "summary": "December 14 update of DeepSeek V4.1 Flash with improved long-horizon agentic tasks, computer use, and project building",
+      "inputPerMillionUsd": 0.15,
+      "outputPerMillionUsd": 0.6,
+      "cachedInputPerMillionUsd": 0.003,
+      "contextWindow": 1000000,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-12-14T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
       "modelId": "minimax/MiniMax-M3",
       "provider": "MiniMax (minimax.io)",
       "displayName": "MiniMax-M3",
@@ -2795,6 +2824,34 @@
       "sourceName": "models.dev",
       "sourceUrl": "https://models.dev/api.json",
       "sourceUpdatedAt": "2026-12-03T00:00:00Z",
+      "verifiedAt": null,
+      "status": "imported",
+      "benchmarkScore": null,
+      "benchmarkRank": null,
+      "benchmarkSource": null,
+      "benchmarkCapturedAt": null
+    },
+    {
+      "modelId": "minimax/MiniMax-M4-Highspeed",
+      "provider": "MiniMax (minimax.io)",
+      "displayName": "MiniMax-M4-Highspeed",
+      "apiModelIds": [
+        "MiniMax-M4-Highspeed"
+      ],
+      "aliases": [
+        "海螺"
+      ],
+      "tags": [
+        "minimax-m"
+      ],
+      "summary": "High-speed MiniMax-M4 with the same performance and about 2-3x output speed",
+      "inputPerMillionUsd": 1.6,
+      "outputPerMillionUsd": 6.2,
+      "cachedInputPerMillionUsd": 0.1,
+      "contextWindow": 1000000,
+      "sourceName": "models.dev",
+      "sourceUrl": "https://models.dev/api.json",
+      "sourceUpdatedAt": "2026-12-14T00:00:00Z",
       "verifiedAt": null,
       "status": "imported",
       "benchmarkScore": null,
