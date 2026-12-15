@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-14T23:18:37.778Z",
-  "inputHash": "9a682fa23c694a8316aabcab4480e1e2756670447197499d40e25274ecec7413",
+  "generatedAt": "2026-12-15T16:59:15.424Z",
+  "inputHash": "7d1db3dfbff5cd1fcc4879ff746a7b8d32d661d3d5989c016765668acde684ff",
   "sourceCount": 1,
   "providerCount": 13,
-  "recordCount": 192,
+  "recordCount": 187,
   "sources": [
     {
       "name": "models.dev",
@@ -13,19 +13,19 @@
       "auditedCommit": "c08035fc978ae61a2aa395230e855cdc80d9c204",
       "license": "MIT",
       "licenseSha256": "dc2dc41c9fea2fd3c41c21c6f484844cab367800b88ff24781f980ad3a9d160a",
-      "payloadSha256": "99929d0f601b00af98e9b3621758d81cea94c45f0f16d4006722afdea921344d",
-      "etag": "W/\"99929d0f601b00af98e9b3621758d81c\"",
+      "payloadSha256": "2a1a99cbec14990c4d3399f2753270783041ceab673cbf2564f536453704707c",
+      "etag": "W/\"2a1a99cbec14990c4d3399f275327078\"",
       "lastModified": null
     }
   ],
   "missingFields": {
     "inputPerMillionUsd": 5,
     "outputPerMillionUsd": 5,
-    "cachedInputPerMillionUsd": 41,
+    "cachedInputPerMillionUsd": 38,
     "contextWindow": 0,
     "sourceUpdatedAt": 2,
-    "verifiedAt": 192,
-    "benchmarkScore": 192
+    "verifiedAt": 187,
+    "benchmarkScore": 187
   },
   "excluded": [
     {
